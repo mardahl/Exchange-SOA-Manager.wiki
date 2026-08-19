@@ -5,6 +5,7 @@ A PowerShell terminal UI for moving Source of Authority (SOA) between on-premise
 ## Pages
 
 - [[Usage]] - how to run the tool, what the statuses mean, what happens on-premises
+- [[Keyboard-shortcuts]] - every key and confirmation prompt
 - [[Prerequisites]] - sync client versions, roles, Graph scopes
 - [[Mailbox-SOA]] - per-mailbox Exchange attribute conversion
 - [[Group-and-Contact-SOA]] - object-level conversion for mail-enabled groups and contacts
